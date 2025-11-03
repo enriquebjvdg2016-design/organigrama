@@ -1,0 +1,70 @@
+graph TD
+    %% Presidente y Vicepresidente
+    1[Presidente/a] --> 2[Vicepresidente/a]
+    
+    %% Comités principales
+    2 --> 3[Comité Deportivo]
+    2 --> 4[Comité de Disciplina]
+    2 --> 5[Comité Arbitral]
+    2 --> 6[Comité Administrativo]
+    
+    %% Dependencias funcionales (línea punteada roja)
+    4 -.-> 2
+    5 -.-> 2
+    
+    %% Comité Deportivo - Secciones
+    3 --> 7[Sec. deportistas profesionales]
+    3 --> 8[Sec. planificación y seguimiento]
+    3 --> 9[Sec. de tecnificación]
+    
+    %% Coordinadores
+    7 --> 10[Coord.1: Enrique Bermúdez]
+    8 --> 11[Coord.2]
+    9 --> 12[Coord.3]
+    
+    %% Responsables
+    10 --> 13[Resp1.1]
+    10 --> 14[Resp1.2]
+    
+    11 --> 15[Resp2.1]
+    11 --> 16[Resp2.2]
+    
+    12 --> 17[Resp3.1]
+    12 --> 18[Resp3.2]
+    
+    %% Personal de tecnificación (asesores en rojo)
+    12 --> 19[Fisio]
+    12 --> 20[Psicólogo Deportivo]
+    
+    %% Estilo para asesores (color rojo)
+    class 19,20 asesorStyle
+    classDef asesorStyle fill:#ffcccc
+    
+    %% Comité de Disciplina
+    4 --> 21[Asesor/a jurídico/a]
+    4 --> 22[Sección Antidopaje]
+    
+    22 --> 23[Médico]
+    22 --> 24[ATS/DUE]
+    
+    %% Comité Arbitral
+    5 --> 25[Dpto. Formación]
+    5 --> 26[Dpto. Ad. Partidos]
+    
+    25 --> 27[Coord/a. Doc]
+    25 --> 28[Adm.]
+    26 --> 28
+    
+    %% Autoridad funcional (línea verde)
+    27 -.-> 28
+    
+    %% Comité Administrativo
+    6 --> 29[Dpto. Económico]
+    6 --> 30[Dpto. Titulaciones]
+    
+    29 --> 31[Adm.]
+    30 --> 31
+    
+    %% Leyenda de estilos
+    linkStyle 5,6 stroke:red,stroke-width:2px,stroke-dasharray: 5 5
+    linkStyle 18 stroke:green,stroke-width:2px
